@@ -46,10 +46,12 @@ export const experience: Experience[] = [
     period: "Aug 2026 — Present",
     current: true,
     points: [
-      "Own lifecycle automation in Klaviyo across the subscription journey: onboarding, trials, payment recovery, renewals and win-back, in Italian and English",
-      "Rebuilding the CRM event and metric layer (CRM 2.0) with product and tech, so every flow triggers on reliable app and payment events",
-      "Report flow performance to leadership by lifecycle stage (new users, existing leads, retention), counting trials and payments rather than opens",
-      "Run QA, localisation and go-live checks for every flow before it reaches customers",
+      "Own end-to-end CRM in Klaviyo across 100+ live flows in Italian and English: onboarding, trials, payment recovery, renewals, upgrades and win-back on email, push and WhatsApp",
+      "Grew CRM's directly attributed share of new revenue from 17% to 29% in one month (Oct to Nov 2026) through lifecycle flows and Black Friday campaigns",
+      "Drove 39% of all plan upgrades in November (748 of 1,910 members), up from 24% the month before",
+      "Launched a win-back journey of 8 emails and 8 pushes where none existed, converting 2% of 3,300 lapsed members into paid orders in its first 24 days",
+      "Rebuilt the CRM event and metric layer (CRM 2.0) with product and tech after auditing 98 flows, 135 segments and 138 metrics",
+      "Built a monthly CRM value ledger reporting trials, payments, upgrades and recovered revenue for 12 flow families, replacing open and click reporting",
     ],
   },
   {
