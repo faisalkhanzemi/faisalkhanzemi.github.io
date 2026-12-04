@@ -15,7 +15,7 @@ export const profile = {
 };
 
 export const heroMetrics = [
-  { from: 2, value: 8, suffix: "+", label: "Years in CRM" },
+  { from: 2, value: 9, suffix: "+", label: "Years in CRM" },
   { from: 1, value: 5, suffix: "", label: "Brands scaled" },
   { from: 1.8, value: 3.4, suffix: "%", decimals: 1, label: "Push CTR achieved" },
   { from: 5, value: 18, prefix: "+", suffix: "%", label: "Retention lift" },

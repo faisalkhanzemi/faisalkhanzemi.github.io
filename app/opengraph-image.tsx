@@ -7,7 +7,7 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 const metrics = [
-  { v: "8+", l: "Years in CRM" },
+  { v: "9+", l: "Years in CRM" },
   { v: "5", l: "Brands scaled" },
   { v: "3.4%", l: "Push CTR" },
   { v: "+18%", l: "Retention lift" },

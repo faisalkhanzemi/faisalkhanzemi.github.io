@@ -47,7 +47,7 @@ export default function Hero() {
         transition={{ duration: 0.7, delay: 0.15, ease }}
         className="mt-7 max-w-2xl text-pretty text-base leading-relaxed text-ink-muted sm:text-lg"
       >
-        8+ years building customer journeys, automation stacks, and data-driven
+        9+ years building customer journeys, automation stacks, and data-driven
         campaigns across subscription apps, home services, consumer tech, food delivery, and
         retail, in UAE, India, and Canada.
       </motion.p>

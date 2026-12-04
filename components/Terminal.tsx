@@ -30,7 +30,7 @@ const facts: Record<string, string[]> = {
     "Analytics GA · SEOmonitor · Semrush · Excel",
   ],
   stats: [
-    "8+    years in CRM",
+    "9+    years in CRM",
     "5     brands scaled (Justlife, Loblaw, Gaana, Zomato, Shopguinea)",
     "3.4%  push CTR achieved at Justlife",
     "+18%  retention lift at Loblaw",

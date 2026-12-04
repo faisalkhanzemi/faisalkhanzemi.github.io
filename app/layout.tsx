@@ -27,7 +27,7 @@ const jetbrains = JetBrains_Mono({
 const SITE_URL = "https://faisalkhanzemi.github.io";
 const TITLE = "Mohd Faisal Khan (faisalkhanzemi) — CRM Manager, Lifecycle Marketing";
 const DESCRIPTION =
-  "Mohd Faisal Khan (@faisalkhanzemi), CRM Manager at Traininpink in Dubai. 8+ years building customer journeys, automation and data-driven campaigns across subscription apps, home services, consumer tech, food delivery and retail.";
+  "Mohd Faisal Khan (@faisalkhanzemi), CRM Manager at Traininpink in Dubai. 9+ years building customer journeys, automation and data-driven campaigns across subscription apps, home services, consumer tech, food delivery and retail.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: TITLE,
     description:
-      "CRM and lifecycle marketing that moves the retention needle. 8+ years across UAE, India, and Canada.",
+      "CRM and lifecycle marketing that moves the retention needle. 9+ years across UAE, India, and Canada.",
     url: SITE_URL,
     siteName: "Mohd Faisal Khan",
     locale: "en_US",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description:
-      "CRM and lifecycle marketing that moves the retention needle. 8+ years across UAE, India, and Canada.",
+      "CRM and lifecycle marketing that moves the retention needle. 9+ years across UAE, India, and Canada.",
   },
 };
 
